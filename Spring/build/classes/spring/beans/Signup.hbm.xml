@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+  "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+  "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="spring.beans">
+  <class name="CustomerOrder"  table="uploadOrder">
+    <property name="name"/>
+    <property name="Password"/>
+    <id name="enrolmant"/>
+    <property name="contact"/>
+    <property name="mailId"/>
+    <property name="course"/>
+    <property name="YOA"/>
+    <property name="address"/>
+    <property name="city"/>
+    <property name="state"/>
+    <property name="gender"/>
+    <property name="DOB"/>
+    <property name="tenthResult"/>
+    <property name="twResult"/>
+    <property name="graduation"/>
+    <property name="internship"/>
+    <property name="resume"/>
+    <property name="category"/>
+    <property name="UGCgpa"/>
+    <property name="cgpa"/>
+    </class>
+</hibernate-mapping>

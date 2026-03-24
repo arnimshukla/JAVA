@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+  "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+  "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="spring.beans">
+  <class name="Company"  table="Company1">
+    <id name="cmpName" column="CmpName"/>
+    <property name="date" column="Date"/>
+    <property name="packages" column="Packages"/>
+    <property name="stream" column="Stream"/>
+    <property name="language" column="Language"/>
+    <property name="yearOfPassout" column="YoP"/>
+    <property name="tenth" column="Tenth"/>
+    <property name="twelth" column="Twelth"/>
+    <property name="CGPA" column="Cgpa"/>
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+  "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+  "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="spring.beans">
+  <class name="Registration"  table="Registration1">
+    <id name="Name" column="Name"/>
+    <property name="Dob" column="DOB"/>
+    <property name="Dob" column="DOB"/>
+    <property name="Contact" column="Contact"/>
+    <property name="tenth" column="Tenth"/>
+    <property name="twelth" column="Twelth"/>
+    <property name="CGPA" column="CGPA"/>
+    <property name="lang" column="lang"/>
+    <property name="yop" column="YOP"/>
+    <property name="Stream" column="Stream"/>
+    <property name="Certification" column="Certification"/>
+    </class>
+</hibernate-mapping>
